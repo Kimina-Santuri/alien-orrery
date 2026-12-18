@@ -293,3 +293,7 @@ Not verified: power watts or battery hours (needs sudo), how it looks by eye in 
 
 ## 2026-11-11: Orrery 0.7.0 released
 Published at the user's request from a plain `build.sh` (version 0.7.0, build 12; commits 5c59d00 and d562483, tag v0.7.0): the power and stall work above. Checked before upload: no `ORRERY_LOCAL` code, page identical to `index.html`, arm64, ad-hoc signature valid; the release build ran a star close-up and Home view with no page errors, the battery rate (15/30) and the "Slower on battery" menu item. The downloaded zip's SHA-256 matches the local one (73be45b2…), and releases/latest points to v0.7.0. Afterwards `/Applications/Orrery.app` was reinstalled as a private 0.7.0 build (`--install --mine`), so `mac/build/` is a --mine build again. Not tested: another Mac, the Open Anyway flow. The website's `orrery.js` is still not regenerated.
+
+## 2026-12-18: site layer
+
+- `tools/site_layer.js`: home page canvas opacity 0.25 (was 1; 0.5 briefly; sliders page stays 1) at the user's request; regenerated the website's `orrery.js` (only that line changed). Committed and pushed at the user's request.
